@@ -265,14 +265,15 @@
    "agency_data_date": "2026-11-10",
    "coverage_note": "Open Confirmed and Potential sites, plus sites evaluated and closed since July 2025. Sites closed or deleted before July 2025 were not provided by LDEQ.",
    "n_records": 370,
-   "n_mapped": 284,
-   "n_orphans": 86,
+   "n_mapped": 285,
+   "n_orphans": 85,
    "loc_sources": {
     "AI_LAYER_CACHED": 3,
+    "COORDS_IN_ADDRESS": 1,
     "GEOCODE": 60,
     "GEOCODE_RELOCATED": 4,
     "LISTED": 217,
-    "ORPHAN": 86
+    "ORPHAN": 85
    },
    "n_outside_parish": 18
   },
@@ -284,12 +285,13 @@
    "agency_data_date": "2026-11-10",
    "coverage_note": "Open sites under Remediation Division oversight, all programs (Confirmed/Potential, Solid Waste, Hazardous Waste, Groundwater, VRP, Brownfields, IAS-Superfund). Closed non-UST remediation sites were not provided by LDEQ; closed UST sites are in LA_LUST.",
    "n_records": 641,
-   "n_mapped": 452,
-   "n_orphans": 189,
+   "n_mapped": 455,
+   "n_orphans": 186,
    "loc_sources": {
     "AI_LAYER_CACHED": 90,
+    "COORDS_IN_ADDRESS": 3,
     "GEOCODE": 362,
-    "ORPHAN": 189
+    "ORPHAN": 186
    },
    "n_outside_parish": 3
   },
@@ -5162,27 +5164,6 @@
   },
   {
    "list": "LA_SHWS",
-   "ai_number": "201785",
-   "name": "Boardwalk Louisiana Midstream LLC - Incident Site",
-   "address": "about 3.9 Mi W of (Lat 30.296160 N Long 91.299660 W)",
-   "city": "Plaquemine",
-   "zip": "70000",
-   "parish": "Iberville",
-   "agency_data_date": "2026-11-10",
-   "loc_source": "ORPHAN",
-   "loc_confidence": null,
-   "coord_method": null,
-   "geocode_matched": null,
-   "flags": [],
-   "site_status": "Confirmed",
-   "open": true,
-   "details": [
-    "Status: Confirmed (open)",
-    "Tracking: REM20170001"
-   ]
-  },
-  {
-   "list": "LA_SHWS",
    "ai_number": "202735",
    "name": "Chevron USA Inc- Huron #2",
    "address": "Hwy 175 & Ellerbe Rd",
@@ -8410,28 +8391,6 @@
   },
   {
    "list": "LA_REM",
-   "ai_number": "101948",
-   "name": "ExxonMobil Corp",
-   "address": "W of DSM Copolymer Lat 30.5029 Lon -91.1776",
-   "city": "Baton Rouge",
-   "zip": "70805",
-   "parish": "East Baton Rouge",
-   "agency_data_date": "2026-11-10",
-   "loc_source": "ORPHAN",
-   "loc_confidence": null,
-   "coord_method": null,
-   "geocode_matched": null,
-   "flags": [],
-   "programs": [
-    "Hazardous Waste"
-   ],
-   "details": [
-    "Program: Hazardous Waste (open)",
-    "Tracking: REM20040001"
-   ]
-  },
-  {
-   "list": "LA_REM",
    "ai_number": "104070",
    "name": "Taylor Propane Gas",
    "address": "Hwy 90 E Right of Way (in front of 6100 SE Evangeline Thruway)",
@@ -9224,28 +9183,6 @@
   },
   {
    "list": "LA_REM",
-   "ai_number": "201785",
-   "name": "Boardwalk Louisiana Midstream LLC - Incident Site",
-   "address": "about 3.9 Mi W of (Lat 30.296160 N Long 91.299660 W)",
-   "city": "Plaquemine",
-   "zip": "70000",
-   "parish": "Iberville",
-   "agency_data_date": "2026-11-10",
-   "loc_source": "ORPHAN",
-   "loc_confidence": null,
-   "coord_method": null,
-   "geocode_matched": null,
-   "flags": [],
-   "programs": [
-    "Confirmed"
-   ],
-   "details": [
-    "Program: Confirmed (open)",
-    "Tracking: REM20170001"
-   ]
-  },
-  {
-   "list": "LA_REM",
    "ai_number": "202735",
    "name": "Chevron USA Inc- Huron #2",
    "address": "Hwy 175 & Ellerbe Rd",
@@ -9594,28 +9531,6 @@
    "details": [
     "Program: LDEQ-LDNR MOU (open)",
     "Tracking: REM20210001"
-   ]
-  },
-  {
-   "list": "LA_REM",
-   "ai_number": "226382",
-   "name": "DTE Louisiana Gathering LLC - Incident Site",
-   "address": "Lat 32.2128 N Long 93.7214 W",
-   "city": "Grand Cane",
-   "zip": null,
-   "parish": "DeSoto",
-   "agency_data_date": "2026-11-10",
-   "loc_source": "ORPHAN",
-   "loc_confidence": null,
-   "coord_method": null,
-   "geocode_matched": null,
-   "flags": [],
-   "programs": [
-    "Solid Waste"
-   ],
-   "details": [
-    "Program: Solid Waste (open)",
-    "Tracking: REM20220001"
    ]
   },
   {
